@@ -1,0 +1,28 @@
+# API 키 / 환경변수
+meditation-shorts/.env
+
+# 생성 결과물 (이미지, 영상, JSON)
+meditation-shorts/results/
+
+# Python 캐시
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 가상환경
+venv/
+.venv/
+env/
+
+# 에디터
+.vscode/
+.idea/
+
+# Claude 내부 데이터
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
